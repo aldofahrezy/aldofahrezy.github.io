@@ -1,0 +1,30 @@
+name: Verify Arsip fusion experiment
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '4,19,34,49 * * * *'
+permissions:
+  contents: read
+  actions: write
+concurrency: arsip-fusion
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/arsip
+          persist-credentials: false
+      - id: check
+        run: python3 .github/arsip/verify_fusion.py
+      - name: Stop after verification or a day without results
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERIFIED: ${{ steps.check.outputs.verified }}
+        run: |
+          age=$(( $(date +%s) - $(git log -1 --format=%ct) ))
+          if [ "$VERIFIED" = true ] || [ "$age" -ge 86400 ]; then
+            gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/arsip-fusion.yml/disable"
+            test "$VERIFIED" = true
+          fi
