@@ -1,0 +1,385 @@
+case,model,score,miss,words,pool,relevant,first,question
+211,BM25,0.5931729515195113,1,6,10,3,25127#25,Apa yang dimaksud dengan kelas Kamikaze ?
+211,BGE 64,0.9060254355346823,0,6,10,3,25127#1,Apa yang dimaksud dengan kelas Kamikaze ?
+211,BGE 512,0.8710785440003372,0,6,10,3,25127#12,Apa yang dimaksud dengan kelas Kamikaze ?
+211,Hybrid,0.732828620477791,1,6,10,3,25127#25,Apa yang dimaksud dengan kelas Kamikaze ?
+358,BM25,0.4306765580733929,1,6,10,1,269409#2,apakah siaran TV tertua di Indonesia?
+358,BGE 64,0.35620718710802235,1,6,10,1,39447#2,apakah siaran TV tertua di Indonesia?
+358,BGE 512,0.3154648767857289,1,6,10,1,5078#3,apakah siaran TV tertua di Indonesia?
+358,Hybrid,0.35620718710802235,1,6,10,1,5078#3,apakah siaran TV tertua di Indonesia?
+367,BM25,0.627674003045399,1,4,12,5,956348#0,Apakah pengertian dari hadist ?
+367,BGE 64,0.7486361493410438,1,4,12,5,16288#1,Apakah pengertian dari hadist ?
+367,BGE 512,0.7486361493410438,1,4,12,5,16288#1,Apakah pengertian dari hadist ?
+367,Hybrid,0.7634994216714084,1,4,12,5,956348#0,Apakah pengertian dari hadist ?
+455,BM25,0.6080414799465779,1,3,10,4,403640#1,Apa ibukota Bohemia?
+455,BGE 64,0.7933009890796179,0,3,10,4,112642#0,Apa ibukota Bohemia?
+455,BGE 512,0.8374713958478636,0,3,10,4,112642#0,Apa ibukota Bohemia?
+455,Hybrid,0.7946775459209727,0,3,10,4,112642#0,Apa ibukota Bohemia?
+478,BM25,0.950420626211048,0,5,10,9,21873#0,siapakah pencipta novel Harry Potter ?
+478,BGE 64,0.9667147927059906,0,5,10,9,21873#0,siapakah pencipta novel Harry Potter ?
+478,BGE 512,0.9667147927059906,0,5,10,9,21873#0,siapakah pencipta novel Harry Potter ?
+478,Hybrid,0.950420626211048,0,5,10,9,21873#0,siapakah pencipta novel Harry Potter ?
+494,BM25,0.8670436848381939,0,6,10,4,198246#1,Kapan istilah digital pertama kali diperkenalkan?
+494,BGE 64,1.0,0,6,10,4,198246#1,Kapan istilah digital pertama kali diperkenalkan?
+494,BGE 512,1.0,0,6,10,4,198246#1,Kapan istilah digital pertama kali diperkenalkan?
+494,Hybrid,0.9279611693743142,0,6,10,4,198246#1,Kapan istilah digital pertama kali diperkenalkan?
+555,BM25,0.772540579167551,1,8,10,6,332173#0,Apakah aroma bahan dari koktail berasal dari buah ?
+555,BGE 64,0.9495662644168644,0,8,10,6,314402#0,Apakah aroma bahan dari koktail berasal dari buah ?
+555,BGE 512,0.9651366671790967,0,8,10,6,314402#0,Apakah aroma bahan dari koktail berasal dari buah ?
+555,Hybrid,0.9538469539548475,0,8,10,6,314402#0,Apakah aroma bahan dari koktail berasal dari buah ?
+614,BM25,0.7720911544214066,0,3,10,3,24694#1,Apakah ibukota Kanada?
+614,BGE 64,0.8451850618939636,0,3,10,3,3817#0,Apakah ibukota Kanada?
+614,BGE 512,0.6787622294601762,1,3,10,3,3817#3,Apakah ibukota Kanada?
+614,Hybrid,0.842377562180273,0,3,10,3,24694#1,Apakah ibukota Kanada?
+709,BM25,0.3154648767857289,1,6,10,1,297388#0,dimanakah Kamen Rider pertama kali dibuat?
+709,BGE 64,0.35620718710802235,1,6,10,1,197075#5,dimanakah Kamen Rider pertama kali dibuat?
+709,BGE 512,0.3333333333333335,1,6,10,1,303151#0,dimanakah Kamen Rider pertama kali dibuat?
+709,Hybrid,0.3010299956639808,1,6,10,1,297388#0,dimanakah Kamen Rider pertama kali dibuat?
+741,BM25,1.0,0,7,10,1,415220#8,Ada berapa superhero dalam semua komik Marvel?
+741,BGE 64,0.3333333333333335,1,7,10,1,415220#4,Ada berapa superhero dalam semua komik Marvel?
+741,BGE 512,1.0,0,7,10,1,415220#8,Ada berapa superhero dalam semua komik Marvel?
+741,Hybrid,1.0,0,7,10,1,415220#8,Ada berapa superhero dalam semua komik Marvel?
+867,BM25,0.9286241047843016,0,5,10,6,6372#13,Bagaimanakah sistem pemerintahan di Lebanon ?
+867,BGE 64,0.9391664772645912,0,5,10,6,6372#13,Bagaimanakah sistem pemerintahan di Lebanon ?
+867,BGE 512,0.958214983820857,0,5,10,6,6372#13,Bagaimanakah sistem pemerintahan di Lebanon ?
+867,Hybrid,0.958080399528401,0,5,10,6,6372#13,Bagaimanakah sistem pemerintahan di Lebanon ?
+899,BM25,0.9705437052559006,0,3,10,6,1567562#0,Apa itu habitat?
+899,BGE 64,0.9495662644168644,0,3,10,6,19007#0,Apa itu habitat?
+899,BGE 512,0.9495662644168644,0,3,10,6,19007#0,Apa itu habitat?
+899,Hybrid,0.9705437052559006,0,3,10,6,19007#0,Apa itu habitat?
+905,BM25,0.7089874950249131,1,4,10,7,12063#2,Kapan Hikayat Genji ditulis?
+905,BGE 64,0.6822301463743139,1,4,10,7,12063#11,Kapan Hikayat Genji ditulis?
+905,BGE 512,0.6631747728725313,1,4,10,7,12063#11,Kapan Hikayat Genji ditulis?
+905,Hybrid,0.694276258299447,1,4,10,7,12063#11,Kapan Hikayat Genji ditulis?
+966,BM25,0.5,1,6,10,1,19634#15,Berapa anggota kelompok musik Dream Theater?
+966,BGE 64,0.28906482631788766,1,6,10,1,19634#0,Berapa anggota kelompok musik Dream Theater?
+966,BGE 512,0.3333333333333335,1,6,10,1,19634#0,Berapa anggota kelompok musik Dream Theater?
+966,Hybrid,0.38685280723454163,1,6,10,1,19922#0,Berapa anggota kelompok musik Dream Theater?
+1053,BM25,0.8175295903539447,0,4,10,2,429295#3,Kapan Seminari Garum didirikan?
+1053,BGE 64,0.8772153153380493,0,4,10,2,429295#3,Kapan Seminari Garum didirikan?
+1053,BGE 512,0.8772153153380493,0,4,10,2,429295#3,Kapan Seminari Garum didirikan?
+1053,Hybrid,0.8503449055347547,0,4,10,2,429295#3,Kapan Seminari Garum didirikan?
+1064,BM25,1.0,0,4,10,1,15813#2,Kapan Naskah Wangsakerta ditulis?
+1064,BGE 64,0.6309297535714573,1,4,10,1,15813#4,Kapan Naskah Wangsakerta ditulis?
+1064,BGE 512,1.0,0,4,10,1,15813#2,Kapan Naskah Wangsakerta ditulis?
+1064,Hybrid,1.0,0,4,10,1,15813#2,Kapan Naskah Wangsakerta ditulis?
+1065,BM25,1.0,0,5,10,1,542048#0,apa yang dimaksud dengan SAGE?
+1065,BGE 64,1.0,0,5,10,1,542048#0,apa yang dimaksud dengan SAGE?
+1065,BGE 512,1.0,0,5,10,1,542048#0,apa yang dimaksud dengan SAGE?
+1065,Hybrid,1.0,0,5,10,1,542048#0,apa yang dimaksud dengan SAGE?
+1204,BM25,0.3154648767857289,1,7,10,1,63410#1,Apa nama lembah yang terkenal di Bukittiinggi ?
+1204,BGE 64,0.38685280723454163,1,7,10,1,295151#4,Apa nama lembah yang terkenal di Bukittiinggi ?
+1204,BGE 512,0.38685280723454163,1,7,10,1,295151#4,Apa nama lembah yang terkenal di Bukittiinggi ?
+1204,Hybrid,0.3333333333333335,1,7,10,1,295151#4,Apa nama lembah yang terkenal di Bukittiinggi ?
+1251,BM25,0.8175295903539447,0,5,9,2,5608#28,Apakah biji duku bisa dimakan ?
+1251,BGE 64,0.468450520161077,1,5,9,2,31379#18,Apakah biji duku bisa dimakan ?
+1251,BGE 512,0.5437713091520254,1,5,9,2,31379#4,Apakah biji duku bisa dimakan ?
+1251,Hybrid,0.8315546295836228,0,5,9,2,5608#28,Apakah biji duku bisa dimakan ?
+1420,BM25,0.38685280723454163,1,8,10,1,437782#7,apakah Ipad adalah salah satu Pocket PC Phone?
+1420,BGE 64,0.5,1,8,10,1,437782#6,apakah Ipad adalah salah satu Pocket PC Phone?
+1420,BGE 512,0.5,1,8,10,1,437782#7,apakah Ipad adalah salah satu Pocket PC Phone?
+1420,Hybrid,0.4306765580733929,1,8,10,1,437782#7,apakah Ipad adalah salah satu Pocket PC Phone?
+1606,BM25,0.9197207891481877,0,8,10,2,138459#2,Apakah album pertama Boy band H.O.T.?
+1606,BGE 64,0.8503449055347547,0,8,10,2,138459#2,Apakah album pertama Boy band H.O.T.?
+1606,BGE 512,1.0,0,8,10,2,138459#2,Apakah album pertama Boy band H.O.T.?
+1606,Hybrid,1.0,0,8,10,2,138459#2,Apakah album pertama Boy band H.O.T.?
+1719,BM25,0.5842273861585908,0,5,13,6,6922#6,Siapa raja pertama kerajaan Banten?
+1719,BGE 64,0.6463391317085909,1,5,13,6,10494#26,Siapa raja pertama kerajaan Banten?
+1719,BGE 512,0.6458375023792302,1,5,13,6,10494#26,Siapa raja pertama kerajaan Banten?
+1719,Hybrid,0.7183750273402226,0,5,13,6,6922#6,Siapa raja pertama kerajaan Banten?
+1764,BM25,0.8315546295836228,0,6,10,2,125943#2,"dimanakah kantor pusat Honeywell International, Inc.?"
+1764,BGE 64,1.0,0,6,10,2,125943#19,"dimanakah kantor pusat Honeywell International, Inc.?"
+1764,BGE 512,0.6934264036172708,1,6,10,2,125943#1,"dimanakah kantor pusat Honeywell International, Inc.?"
+1764,Hybrid,0.9197207891481877,0,6,10,2,125943#2,"dimanakah kantor pusat Honeywell International, Inc.?"
+1795,BM25,1.0,0,4,10,2,4032#10,Berapa luas daerah Palembang ?
+1795,BGE 64,1.0,0,4,10,2,4032#0,Berapa luas daerah Palembang ?
+1795,BGE 512,1.0,0,4,10,2,4032#0,Berapa luas daerah Palembang ?
+1795,Hybrid,1.0,0,4,10,2,4032#10,Berapa luas daerah Palembang ?
+1858,BM25,0.9674679834891693,0,5,10,3,32824#4,Berapa luas Kabupaten Bangka Selatan?
+1858,BGE 64,1.0,0,5,10,3,32824#2,Berapa luas Kabupaten Bangka Selatan?
+1858,BGE 512,0.9674679834891693,0,5,10,3,32824#2,Berapa luas Kabupaten Bangka Selatan?
+1858,Hybrid,0.9674679834891693,0,5,10,3,32824#4,Berapa luas Kabupaten Bangka Selatan?
+1912,BM25,1.0,0,7,10,8,409136#0,Apa yang dimaksud dengan Zaman Viking Eropa?
+1912,BGE 64,0.9888026041880241,0,7,10,8,353390#0,Apa yang dimaksud dengan Zaman Viking Eropa?
+1912,BGE 512,1.0,0,7,10,8,353390#0,Apa yang dimaksud dengan Zaman Viking Eropa?
+1912,Hybrid,1.0,0,7,10,8,353390#0,Apa yang dimaksud dengan Zaman Viking Eropa?
+1952,BM25,0.8065735963827294,0,7,10,2,34554#2,Apakah yang dimaksud dengan organisasi non pemerintah?
+1952,BGE 64,0.8315546295836228,0,7,10,2,34554#2,Apakah yang dimaksud dengan organisasi non pemerintah?
+1952,BGE 512,0.6240505200038378,1,7,10,2,197093#0,Apakah yang dimaksud dengan organisasi non pemerintah?
+1952,Hybrid,0.812051593368337,0,7,10,2,34554#2,Apakah yang dimaksud dengan organisasi non pemerintah?
+1982,BM25,0.38685280723454163,1,4,10,1,19033#1,Apa nama ilmiah lele ?
+1982,BGE 64,0.3333333333333335,1,4,10,1,19033#1,Apa nama ilmiah lele ?
+1982,BGE 512,0.3333333333333335,1,4,10,1,19033#2,Apa nama ilmiah lele ?
+1982,Hybrid,0.3333333333333335,1,4,10,1,19033#1,Apa nama ilmiah lele ?
+2010,BM25,0.9674679834891693,0,4,10,3,4000#1,dimankah letak provinsi Bengkulu?
+2010,BGE 64,0.9674679834891693,0,4,10,3,3774#0,dimankah letak provinsi Bengkulu?
+2010,BGE 512,0.9325210919548241,0,4,10,3,3774#0,dimankah letak provinsi Bengkulu?
+2010,Hybrid,1.0,0,4,10,3,3774#0,dimankah letak provinsi Bengkulu?
+2105,BM25,0.0,1,6,12,1,13680#2,Ada berapakah surah dalam Al-Quran ?
+2105,BGE 64,1.0,0,6,12,1,13680#0,Ada berapakah surah dalam Al-Quran ?
+2105,BGE 512,1.0,0,6,12,1,13680#0,Ada berapakah surah dalam Al-Quran ?
+2105,Hybrid,0.35620718710802235,1,6,12,1,13680#2,Ada berapakah surah dalam Al-Quran ?
+2159,BM25,1.0,0,6,10,2,103253#1,apa nama puncak tertinggi gunung alpen?
+2159,BGE 64,0.8315546295836228,0,6,10,2,103253#0,apa nama puncak tertinggi gunung alpen?
+2159,BGE 512,1.0,0,6,10,2,103253#0,apa nama puncak tertinggi gunung alpen?
+2159,Hybrid,1.0,0,6,10,2,103253#1,apa nama puncak tertinggi gunung alpen?
+2188,BM25,1.0,0,7,10,2,55510#0,Apakah jabatan Prof. Dr. Johannes Baptista Sumarlin?
+2188,BGE 64,1.0,0,7,10,2,55510#0,Apakah jabatan Prof. Dr. Johannes Baptista Sumarlin?
+2188,BGE 512,1.0,0,7,10,2,55510#0,Apakah jabatan Prof. Dr. Johannes Baptista Sumarlin?
+2188,Hybrid,1.0,0,7,10,2,55510#0,Apakah jabatan Prof. Dr. Johannes Baptista Sumarlin?
+2215,BM25,0.8002671129756276,0,8,10,5,10#2,Apa mayoritas agama yang dianut di pulau Bali ?
+2215,BGE 64,0.9896062251871525,0,8,10,5,10#14,Apa mayoritas agama yang dianut di pulau Bali ?
+2215,BGE 512,0.9896062251871525,0,8,10,5,10#14,Apa mayoritas agama yang dianut di pulau Bali ?
+2215,Hybrid,0.9325172924861034,0,8,10,5,10#2,Apa mayoritas agama yang dianut di pulau Bali ?
+2216,BM25,0.7606395682357036,1,5,10,4,82#39,Apa yang dimaksud dengan Sel ?
+2216,BGE 64,0.9267582364714126,0,5,10,4,82#0,Apa yang dimaksud dengan Sel ?
+2216,BGE 512,0.9349366583346498,0,5,10,4,82#0,Apa yang dimaksud dengan Sel ?
+2216,Hybrid,0.9047172294870753,0,5,10,4,82#0,Apa yang dimaksud dengan Sel ?
+2282,BM25,1.0,0,3,10,1,779677#2,Apa itu paleoantropologi?
+2282,BGE 64,0.6309297535714573,1,3,10,1,79247#0,Apa itu paleoantropologi?
+2282,BGE 512,1.0,0,3,10,1,779677#2,Apa itu paleoantropologi?
+2282,Hybrid,1.0,0,3,10,1,779677#2,Apa itu paleoantropologi?
+2327,BM25,1.0,0,3,2,2,4468#2,berapakah luas Mesir?
+2327,BGE 64,1.0,0,3,2,2,4468#2,berapakah luas Mesir?
+2327,BGE 512,1.0,0,3,2,2,4468#2,berapakah luas Mesir?
+2327,Hybrid,1.0,0,3,2,2,4468#2,berapakah luas Mesir?
+2638,BM25,1.0,0,6,2,2,742115#0,Apa yang dimaksud dengan rabun dekat?
+2638,BGE 64,1.0,0,6,2,2,742115#0,Apa yang dimaksud dengan rabun dekat?
+2638,BGE 512,1.0,0,6,2,2,742115#0,Apa yang dimaksud dengan rabun dekat?
+2638,Hybrid,1.0,0,6,2,2,742115#0,Apa yang dimaksud dengan rabun dekat?
+2797,BM25,1.0,0,4,10,4,128166#3,berapakah luas kota Luwuk?
+2797,BGE 64,0.9438661545147249,0,4,10,4,4243#8,berapakah luas kota Luwuk?
+2797,BGE 512,0.9438661545147249,0,4,10,4,128166#0,berapakah luas kota Luwuk?
+2797,Hybrid,0.9828920819566879,0,4,10,4,128166#0,berapakah luas kota Luwuk?
+2843,BM25,1.0,0,7,10,1,10944#4,Apakah Albert Einstein‎ filsuf berasal dari Jerman?
+2843,BGE 64,1.0,0,7,10,1,10944#4,Apakah Albert Einstein‎ filsuf berasal dari Jerman?
+2843,BGE 512,1.0,0,7,10,1,10944#4,Apakah Albert Einstein‎ filsuf berasal dari Jerman?
+2843,Hybrid,1.0,0,7,10,1,10944#4,Apakah Albert Einstein‎ filsuf berasal dari Jerman?
+2851,BM25,1.0,0,9,10,1,1867715#0,Apakah Amy Rose adalah tokoh utama dalam serian Sonic?
+2851,BGE 64,1.0,0,9,10,1,1867715#0,Apakah Amy Rose adalah tokoh utama dalam serian Sonic?
+2851,BGE 512,1.0,0,9,10,1,1867715#0,Apakah Amy Rose adalah tokoh utama dalam serian Sonic?
+2851,Hybrid,1.0,0,9,10,1,1867715#0,Apakah Amy Rose adalah tokoh utama dalam serian Sonic?
+2954,BM25,0.5912352048230278,1,6,10,2,235025#0,Kapan Tite Kubo mengarang manga Bleach?
+2954,BGE 64,0.3956467236022119,1,6,10,2,37264#8,Kapan Tite Kubo mengarang manga Bleach?
+2954,BGE 512,0.4413074093566384,1,6,10,2,37264#8,Kapan Tite Kubo mengarang manga Bleach?
+2954,Hybrid,0.5714285040141095,1,6,10,2,37264#8,Kapan Tite Kubo mengarang manga Bleach?
+2987,BM25,1.0,0,4,10,9,375755#0,Kapan ilmu biologi ditemukan ?
+2987,BGE 64,0.9937947856332161,0,4,10,9,9#3,Kapan ilmu biologi ditemukan ?
+2987,BGE 512,0.9937947856332161,0,4,10,9,9#3,Kapan ilmu biologi ditemukan ?
+2987,Hybrid,1.0,0,4,10,9,80650#1,Kapan ilmu biologi ditemukan ?
+3031,BM25,1.0,0,4,10,1,329600#0,Apakah warna bendera Moldova ?
+3031,BGE 64,1.0,0,4,10,1,329600#0,Apakah warna bendera Moldova ?
+3031,BGE 512,1.0,0,4,10,1,329600#0,Apakah warna bendera Moldova ?
+3031,Hybrid,1.0,0,4,10,1,329600#0,Apakah warna bendera Moldova ?
+3046,BM25,1.0,0,3,10,10,375237#0,Apa itu transistor?
+3046,BGE 64,1.0,0,3,10,10,3299#0,Apa itu transistor?
+3046,BGE 512,1.0,0,3,10,10,3299#2,Apa itu transistor?
+3046,Hybrid,1.0,0,3,10,10,3299#2,Apa itu transistor?
+3071,BM25,0.4217734095488642,1,4,10,2,4264#7,berapakah luas Maluku Utara?
+3071,BGE 64,0.5912352048230278,1,4,10,2,4264#1,berapakah luas Maluku Utara?
+3071,BGE 512,0.8315546295836228,0,4,10,2,4266#19,berapakah luas Maluku Utara?
+3071,Hybrid,0.5510955993971216,1,4,10,2,32706#0,berapakah luas Maluku Utara?
+3095,BM25,0.3010299956639808,1,6,10,1,109151#3,Berapa jumlah sel pada tubuh manusia?
+3095,BGE 64,0.6309297535714573,1,6,10,1,15624#1,Berapa jumlah sel pada tubuh manusia?
+3095,BGE 512,0.4306765580733929,1,6,10,1,82#0,Berapa jumlah sel pada tubuh manusia?
+3095,Hybrid,0.3243991050595312,1,6,10,1,82#0,Berapa jumlah sel pada tubuh manusia?
+3121,BM25,0.38685280723454163,1,7,10,1,28450#5,Apakah Pemasaran Internasional dapat menyebabkan kenaikan harga?
+3121,BGE 64,0.5,1,7,10,1,152494#1,Apakah Pemasaran Internasional dapat menyebabkan kenaikan harga?
+3121,BGE 512,0.28906482631788766,1,7,10,1,152494#1,Apakah Pemasaran Internasional dapat menyebabkan kenaikan harga?
+3121,Hybrid,0.28906482631788766,1,7,10,1,28450#5,Apakah Pemasaran Internasional dapat menyebabkan kenaikan harga?
+3146,BM25,0.5000000000000001,1,6,10,2,186794#0,Kapan ilmu Ekonomi pertama kali ditemukan ?
+3146,BGE 64,0.6240505200038378,1,6,10,2,34#5,Kapan ilmu Ekonomi pertama kali ditemukan ?
+3146,BGE 512,0.8315546295836228,0,6,10,2,117479#17,Kapan ilmu Ekonomi pertama kali ditemukan ?
+3146,Hybrid,0.6107813243812262,1,6,10,2,34#5,Kapan ilmu Ekonomi pertama kali ditemukan ?
+3300,BM25,1.0,0,8,10,1,2068866#0,apakah metode ujian yang di gunakan pada SBMPTBR ?
+3300,BGE 64,1.0,0,8,10,1,2068866#0,apakah metode ujian yang di gunakan pada SBMPTBR ?
+3300,BGE 512,1.0,0,8,10,1,2068866#0,apakah metode ujian yang di gunakan pada SBMPTBR ?
+3300,Hybrid,1.0,0,8,10,1,2068866#0,apakah metode ujian yang di gunakan pada SBMPTBR ?
+3376,BM25,0.6309297535714573,1,6,10,1,54416#5,apakah nama ibu kota negara cina?
+3376,BGE 64,0.5,1,6,10,1,54416#5,apakah nama ibu kota negara cina?
+3376,BGE 512,0.5,1,6,10,1,60554#0,apakah nama ibu kota negara cina?
+3376,Hybrid,0.6309297535714573,1,6,10,1,54416#5,apakah nama ibu kota negara cina?
+3415,BM25,1.0,0,4,10,1,737255#2,Dimana Ishikawa Goemon lahir?
+3415,BGE 64,1.0,0,4,10,1,737255#2,Dimana Ishikawa Goemon lahir?
+3415,BGE 512,1.0,0,4,10,1,737255#2,Dimana Ishikawa Goemon lahir?
+3415,Hybrid,1.0,0,4,10,1,737255#2,Dimana Ishikawa Goemon lahir?
+3570,BM25,0.8583865208653804,0,5,10,6,441944#11,Apakah penyakit Herpes bisa disembuhkan ?
+3570,BGE 64,0.8750832721664333,0,5,10,6,441944#8,Apakah penyakit Herpes bisa disembuhkan ?
+3570,BGE 512,0.9147029315959613,0,5,10,6,441944#11,Apakah penyakit Herpes bisa disembuhkan ?
+3570,Hybrid,0.8650171072515839,0,5,10,6,441944#11,Apakah penyakit Herpes bisa disembuhkan ?
+3761,BM25,0.8726787744521319,0,5,10,4,7841#3,dari manakah asal kata Ensiklopedia ?
+3761,BGE 64,0.8670436848381939,0,5,10,4,7841#3,dari manakah asal kata Ensiklopedia ?
+3761,BGE 512,0.8670436848381939,0,5,10,4,7841#3,dari manakah asal kata Ensiklopedia ?
+3761,Hybrid,0.8670436848381939,0,5,10,4,7841#3,dari manakah asal kata Ensiklopedia ?
+3780,BM25,0.6256646589861506,1,8,10,3,44581#49,apakah nama lagu pertama L'Arc~en~Ciel?
+3780,BGE 64,0.6340499455108035,1,8,10,3,44581#15,apakah nama lagu pertama L'Arc~en~Ciel?
+3780,BGE 512,0.6340499455108035,1,8,10,3,44581#15,apakah nama lagu pertama L'Arc~en~Ciel?
+3780,Hybrid,0.6340499455108035,1,8,10,3,44581#15,apakah nama lagu pertama L'Arc~en~Ciel?
+3788,BM25,0.9674679834891693,0,5,10,3,4070#19,Bagaimana bentuk khas Batik cirebon?
+3788,BGE 64,0.9469024295259745,0,5,10,3,4061#68,Bagaimana bentuk khas Batik cirebon?
+3788,BGE 512,0.9674679834891693,0,5,10,3,4061#68,Bagaimana bentuk khas Batik cirebon?
+3788,Hybrid,0.9674679834891693,0,5,10,3,4061#68,Bagaimana bentuk khas Batik cirebon?
+3934,BM25,0.9492756620369743,0,6,10,7,323405#11,Kapan Kulkul digunakan oleh masyarakat Bali ?
+3934,BGE 64,0.9888009031441519,0,6,10,7,323405#0,Kapan Kulkul digunakan oleh masyarakat Bali ?
+3934,BGE 512,0.9950883841893561,0,6,10,7,323405#0,Kapan Kulkul digunakan oleh masyarakat Bali ?
+3934,Hybrid,0.9845890253040209,0,6,10,7,323405#11,Kapan Kulkul digunakan oleh masyarakat Bali ?
+3977,BM25,0.9799214801447081,0,4,10,7,33176#21,Apa itu kebudayaan Neolitik?
+3977,BGE 64,0.906029422444528,0,4,10,7,373092#0,Apa itu kebudayaan Neolitik?
+3977,BGE 512,0.9093183643170806,0,4,10,7,33176#21,Apa itu kebudayaan Neolitik?
+3977,Hybrid,0.9588033487878656,0,4,10,7,33176#21,Apa itu kebudayaan Neolitik?
+4058,BM25,0.9447176050778178,0,4,10,4,201091#16,Apakah Kubis mengandung vitamin?
+4058,BGE 64,0.9550236580992476,0,4,10,4,201091#16,Apakah Kubis mengandung vitamin?
+4058,BGE 512,0.9558295932317544,0,4,10,4,201091#16,Apakah Kubis mengandung vitamin?
+4058,Hybrid,0.9438661545147249,0,4,10,4,201091#16,Apakah Kubis mengandung vitamin?
+4145,BM25,1.0,0,5,10,6,6276#55,Kapan tabel periodik pertama dipublikasikan?
+4145,BGE 64,0.8943854911728584,0,5,10,6,6276#40,Kapan tabel periodik pertama dipublikasikan?
+4145,BGE 512,0.9292488239937616,0,5,10,6,6276#40,Kapan tabel periodik pertama dipublikasikan?
+4145,Hybrid,0.9651366671790967,0,5,10,6,6276#40,Kapan tabel periodik pertama dipublikasikan?
+4151,BM25,0.5642221110316636,1,4,10,3,7801#71,Kapan Yasser Arafat meninggal?
+4151,BGE 64,0.5049197748991976,1,4,10,3,7801#62,Kapan Yasser Arafat meninggal?
+4151,BGE 512,0.6394562303262415,1,4,10,3,7801#62,Kapan Yasser Arafat meninggal?
+4151,Hybrid,0.6188906763630467,1,4,10,3,7801#62,Kapan Yasser Arafat meninggal?
+4155,BM25,0.6182885020492785,1,7,10,3,139493#20,Siapa pendiri National Aeronautics and Space Administration?
+4155,BGE 64,0.7461976723150331,0,7,10,3,4373#77,Siapa pendiri National Aeronautics and Space Administration?
+4155,BGE 512,0.7613569414627898,0,7,10,3,4373#77,Siapa pendiri National Aeronautics and Space Administration?
+4155,Hybrid,0.766971940890171,0,7,10,3,4373#77,Siapa pendiri National Aeronautics and Space Administration?
+4171,BM25,1.0,0,7,10,1,78820#13,Di manakah Pembangkit Listrik Nuklir Obninsk terletak?
+4171,BGE 64,0.6309297535714573,1,7,10,1,264046#0,Di manakah Pembangkit Listrik Nuklir Obninsk terletak?
+4171,BGE 512,0.6309297535714573,1,7,10,1,264046#0,Di manakah Pembangkit Listrik Nuklir Obninsk terletak?
+4171,Hybrid,1.0,0,7,10,1,78820#13,Di manakah Pembangkit Listrik Nuklir Obninsk terletak?
+4203,BM25,0.4306765580733929,1,4,10,1,32296#0,Kapan Tokugawa Ieyasu lahir?
+4203,BGE 64,1.0,0,4,10,1,32296#1,Kapan Tokugawa Ieyasu lahir?
+4203,BGE 512,1.0,0,4,10,1,32296#1,Kapan Tokugawa Ieyasu lahir?
+4203,Hybrid,0.6309297535714573,1,4,10,1,32296#0,Kapan Tokugawa Ieyasu lahir?
+4211,BM25,0.6309297535714573,1,9,9,1,15424#16,berapakah batas suhu yang bisa ditoleransi oleh Thermus aquaticus?
+4211,BGE 64,0.6309297535714573,1,9,9,1,4660#14,berapakah batas suhu yang bisa ditoleransi oleh Thermus aquaticus?
+4211,BGE 512,1.0,0,9,9,1,42564#0,berapakah batas suhu yang bisa ditoleransi oleh Thermus aquaticus?
+4211,Hybrid,1.0,0,9,9,1,42564#0,berapakah batas suhu yang bisa ditoleransi oleh Thermus aquaticus?
+4358,BM25,1.0,0,7,9,1,782592#1,Siapakah yang terlibat dalam proyek SOI ASIA?
+4358,BGE 64,1.0,0,7,9,1,782592#1,Siapakah yang terlibat dalam proyek SOI ASIA?
+4358,BGE 512,1.0,0,7,9,1,782592#1,Siapakah yang terlibat dalam proyek SOI ASIA?
+4358,Hybrid,1.0,0,7,9,1,782592#1,Siapakah yang terlibat dalam proyek SOI ASIA?
+4375,BM25,0.5833416105149334,1,5,10,3,110269#0,Kapan internet pertama kali ditemukan ?
+4375,BGE 64,0.8385465274895064,0,5,10,3,125681#30,Kapan internet pertama kali ditemukan ?
+4375,BGE 512,0.9134015924715544,0,5,10,3,125681#30,Kapan internet pertama kali ditemukan ?
+4375,Hybrid,0.8603443310417204,0,5,10,3,6754#1,Kapan internet pertama kali ditemukan ?
+4387,BM25,0.6309297535714573,1,4,10,1,55382#1,berapakah luas Kabupaten Trenggalek?
+4387,BGE 64,1.0,0,4,10,1,4146#0,berapakah luas Kabupaten Trenggalek?
+4387,BGE 512,1.0,0,4,10,1,4146#0,berapakah luas Kabupaten Trenggalek?
+4387,Hybrid,1.0,0,4,10,1,4146#0,berapakah luas Kabupaten Trenggalek?
+4485,BM25,0.9197207891481877,0,4,10,2,407668#18,Darimana asal Teungku Fakinah?
+4485,BGE 64,0.6509209298071323,1,4,10,2,407668#0,Darimana asal Teungku Fakinah?
+4485,BGE 512,0.6934264036172708,1,4,10,2,407668#0,Darimana asal Teungku Fakinah?
+4485,Hybrid,0.6934264036172708,1,4,10,2,407668#0,Darimana asal Teungku Fakinah?
+4500,BM25,0.8396538878217251,0,5,10,4,6589#15,Dimana sungai Bengawan Solo terletak?
+4500,BGE 64,0.9005471983095722,0,5,10,4,6589#0,Dimana sungai Bengawan Solo terletak?
+4500,BGE 512,0.9279611693743142,0,5,10,4,6589#0,Dimana sungai Bengawan Solo terletak?
+4500,Hybrid,0.9178287402913377,0,5,10,4,6589#15,Dimana sungai Bengawan Solo terletak?
+4506,BM25,0.7928654229965445,0,6,10,3,143731#0,Siapakah yang menciptakan kamera pertama kali ?
+4506,BGE 64,0.5931729515195113,1,6,10,3,2980#1,Siapakah yang menciptakan kamera pertama kali ?
+4506,BGE 512,0.5833416105149334,1,6,10,3,2980#1,Siapakah yang menciptakan kamera pertama kali ?
+4506,Hybrid,0.8451850618939636,0,6,10,3,143731#0,Siapakah yang menciptakan kamera pertama kali ?
+4517,BM25,1.0,0,5,10,2,2335130#0,Kapan Manusia bertopeng besi meninggal?
+4517,BGE 64,0.8175295903539447,0,5,10,2,2335130#0,Kapan Manusia bertopeng besi meninggal?
+4517,BGE 512,0.9197207891481877,0,5,10,2,2335130#0,Kapan Manusia bertopeng besi meninggal?
+4517,Hybrid,1.0,0,5,10,2,2335130#0,Kapan Manusia bertopeng besi meninggal?
+4519,BM25,0.8395700624665825,0,6,10,3,45442#11,Berapa jumlah suku bangsa di Indonesia ?
+4519,BGE 64,0.7122630665145961,1,6,10,3,245639#13,Berapa jumlah suku bangsa di Indonesia ?
+4519,BGE 512,1.0,0,6,10,3,44#4,Berapa jumlah suku bangsa di Indonesia ?
+4519,Hybrid,0.9325210919548241,0,6,10,3,44#4,Berapa jumlah suku bangsa di Indonesia ?
+4608,BM25,0.9217868789962073,0,7,10,3,365564#6,apakah mata uang yang digunakan di Yunani?
+4608,BGE 64,0.6546154994739983,1,7,10,3,22527#46,apakah mata uang yang digunakan di Yunani?
+4608,BGE 512,0.6462302129493455,1,7,10,3,4494#20,apakah mata uang yang digunakan di Yunani?
+4608,Hybrid,0.8457371962750816,0,7,10,3,365564#6,apakah mata uang yang digunakan di Yunani?
+4732,BM25,1.0,0,4,10,1,17848#0,Berapa luas kelurahan Cipulir?
+4732,BGE 64,1.0,0,4,10,1,17848#0,Berapa luas kelurahan Cipulir?
+4732,BGE 512,1.0,0,4,10,1,17848#0,Berapa luas kelurahan Cipulir?
+4732,Hybrid,1.0,0,4,10,1,17848#0,Berapa luas kelurahan Cipulir?
+4745,BM25,0.5012658353418871,1,4,10,2,10382#7,dimanakah kantor pusat Microsoft ?
+4745,BGE 64,0.9197207891481877,0,4,10,2,15055#0,dimanakah kantor pusat Microsoft ?
+4745,BGE 512,0.9197207891481877,0,4,10,2,15055#0,dimanakah kantor pusat Microsoft ?
+4745,Hybrid,0.6934264036172708,1,4,10,2,3597#14,dimanakah kantor pusat Microsoft ?
+4805,BM25,0.7629371898492954,1,8,10,5,259042#2,Siapa yang melantik Dewan Rakyat di Britania Raya?
+4805,BGE 64,0.9609247825245574,0,8,10,5,259042#0,Siapa yang melantik Dewan Rakyat di Britania Raya?
+4805,BGE 512,0.9560290452802052,0,8,10,5,259042#0,Siapa yang melantik Dewan Rakyat di Britania Raya?
+4805,Hybrid,0.9284591831945489,0,8,10,5,259042#0,Siapa yang melantik Dewan Rakyat di Britania Raya?
+4816,BM25,1.0,0,4,10,1,1779373#0,Kapan Bayezid I lahir ?
+4816,BGE 64,1.0,0,4,10,1,1779373#0,Kapan Bayezid I lahir ?
+4816,BGE 512,1.0,0,4,10,1,1779373#0,Kapan Bayezid I lahir ?
+4816,Hybrid,1.0,0,4,10,1,1779373#0,Kapan Bayezid I lahir ?
+4836,BM25,1.0,0,8,9,2,2084153#0,Sejak kapan tradisi penamaan dalam suku bali dimulai?
+4836,BGE 64,1.0,0,8,9,2,22533#7,Sejak kapan tradisi penamaan dalam suku bali dimulai?
+4836,BGE 512,1.0,0,8,9,2,2084153#0,Sejak kapan tradisi penamaan dalam suku bali dimulai?
+4836,Hybrid,1.0,0,8,9,2,2084153#0,Sejak kapan tradisi penamaan dalam suku bali dimulai?
+4960,BM25,0.7606395682357036,1,5,10,4,3768#27,Apakah suku asli masyarakat Riau ?
+4960,BGE 64,0.6886007376100177,1,5,10,4,9992#0,Apakah suku asli masyarakat Riau ?
+4960,BGE 512,0.8485833840018001,0,5,10,4,3768#24,Apakah suku asli masyarakat Riau ?
+4960,Hybrid,0.9047172294870753,0,5,10,4,3768#24,Apakah suku asli masyarakat Riau ?
+4979,BM25,1.0,0,7,10,1,435220#2,Kapankah Karikatur  muncul pertama kali di Indonesia ?
+4979,BGE 64,0.6309297535714573,1,7,10,1,435220#1,Kapankah Karikatur  muncul pertama kali di Indonesia ?
+4979,BGE 512,1.0,0,7,10,1,435220#2,Kapankah Karikatur  muncul pertama kali di Indonesia ?
+4979,Hybrid,1.0,0,7,10,1,435220#2,Kapankah Karikatur  muncul pertama kali di Indonesia ?
+5104,BM25,1.0,0,7,10,1,1088450#0,siapakah isteri Mayor Jenderal TNI Adang Ruchiatna?
+5104,BGE 64,1.0,0,7,10,1,1088450#0,siapakah isteri Mayor Jenderal TNI Adang Ruchiatna?
+5104,BGE 512,1.0,0,7,10,1,1088450#0,siapakah isteri Mayor Jenderal TNI Adang Ruchiatna?
+5104,Hybrid,1.0,0,7,10,1,1088450#0,siapakah isteri Mayor Jenderal TNI Adang Ruchiatna?
+5117,BM25,0.9930783166417602,0,3,10,6,108645#22,Siapakah Wu Zetian?
+5117,BGE 64,0.8680270045157376,0,3,10,6,108645#0,Siapakah Wu Zetian?
+5117,BGE 512,0.8965508479224735,0,3,10,6,108645#0,Siapakah Wu Zetian?
+5117,Hybrid,0.9833032486989469,0,3,10,6,108645#22,Siapakah Wu Zetian?
+5172,BM25,0.6955762265703532,1,2,10,4,4130#4,dimanakah Mojokerto ?
+5172,BGE 64,0.9438661545147249,0,2,10,4,4129#0,dimanakah Mojokerto ?
+5172,BGE 512,0.8117854639642849,0,2,10,4,4129#0,dimanakah Mojokerto ?
+5172,Hybrid,0.8270433092474514,0,2,10,4,4129#0,dimanakah Mojokerto ?
+5210,BM25,0.8276904491046956,0,8,10,4,4396#48,bahasa apakah yang paling banyak digunakan di Afganistan?
+5210,BGE 64,0.8670436848381939,0,8,10,4,4396#48,bahasa apakah yang paling banyak digunakan di Afganistan?
+5210,BGE 512,0.9438661545147249,0,8,10,4,4396#48,bahasa apakah yang paling banyak digunakan di Afganistan?
+5210,Hybrid,0.9267582364714126,0,8,10,4,4396#48,bahasa apakah yang paling banyak digunakan di Afganistan?
+5245,BM25,0.9493885684853096,0,8,10,4,2805#0,negara manakah yang paling banyak menggunakan Bahasa Sanskerta?
+5245,BGE 64,0.9493885684853096,0,8,10,4,6034#0,negara manakah yang paling banyak menggunakan Bahasa Sanskerta?
+5245,BGE 512,0.8768488056296351,0,8,10,4,6034#23,negara manakah yang paling banyak menggunakan Bahasa Sanskerta?
+5245,Hybrid,0.9493885684853096,0,8,10,4,6034#23,negara manakah yang paling banyak menggunakan Bahasa Sanskerta?
+5276,BM25,0.6309297535714573,1,8,10,1,149905#4,apakah Bioskop Metropole adalah bioskop tertua di Indonesia?
+5276,BGE 64,0.5,1,8,10,1,149905#0,apakah Bioskop Metropole adalah bioskop tertua di Indonesia?
+5276,BGE 512,0.6309297535714573,1,8,10,1,149905#4,apakah Bioskop Metropole adalah bioskop tertua di Indonesia?
+5276,Hybrid,0.6309297535714573,1,8,10,1,149905#4,apakah Bioskop Metropole adalah bioskop tertua di Indonesia?
+5376,BM25,0.5,1,4,11,1,40815#1,Kapan Toei Animation berdiri ?
+5376,BGE 64,0.4306765580733929,1,4,11,1,40815#0,Kapan Toei Animation berdiri ?
+5376,BGE 512,0.38685280723454163,1,4,11,1,40815#0,Kapan Toei Animation berdiri ?
+5376,Hybrid,0.46533827903669644,1,4,11,1,40815#0,Kapan Toei Animation berdiri ?
+5438,BM25,0.9374130297304557,0,5,10,5,3720#16,Apa yang dimaksud dengan hidrogen?
+5438,BGE 64,0.8393423304510702,0,5,10,5,3720#0,Apa yang dimaksud dengan hidrogen?
+5438,BGE 512,0.9519709359886506,0,5,10,5,3720#0,Apa yang dimaksud dengan hidrogen?
+5438,Hybrid,1.0,0,5,10,5,3720#16,Apa yang dimaksud dengan hidrogen?
+5452,BM25,0.2982542196018181,1,4,12,4,12862#6,Siapakah kaisar pertama Romawi ?
+5452,BGE 64,0.662072713098975,1,4,12,4,56174#0,Siapakah kaisar pertama Romawi ?
+5452,BGE 512,0.7045057227504283,1,4,12,4,56174#0,Siapakah kaisar pertama Romawi ?
+5452,Hybrid,0.5604615934829589,1,4,12,4,56174#0,Siapakah kaisar pertama Romawi ?
+5503,BM25,0.6934264036172708,1,5,10,2,2494205#11,Dimana letak Suku Anak Dalam ?
+5503,BGE 64,1.0,0,5,10,2,32409#1,Dimana letak Suku Anak Dalam ?
+5503,BGE 512,1.0,0,5,10,2,32409#1,Dimana letak Suku Anak Dalam ?
+5503,Hybrid,1.0,0,5,10,2,32409#1,Dimana letak Suku Anak Dalam ?
+5644,BM25,1.0,0,5,10,1,1604708#9,Apakah Raymond IV pernah menikah?
+5644,BGE 64,1.0,0,5,10,1,1604708#9,Apakah Raymond IV pernah menikah?
+5644,BGE 512,1.0,0,5,10,1,1604708#9,Apakah Raymond IV pernah menikah?
+5644,Hybrid,1.0,0,5,10,1,1604708#9,Apakah Raymond IV pernah menikah?
+5675,BM25,0.8772153153380493,0,4,10,2,6207#0,berapakah luas Kalimantan barat?
+5675,BGE 64,0.9197207891481877,0,4,10,2,6207#0,berapakah luas Kalimantan barat?
+5675,BGE 512,0.9197207891481877,0,4,10,2,6207#0,berapakah luas Kalimantan barat?
+5675,Hybrid,1.0,0,4,10,2,6207#0,berapakah luas Kalimantan barat?
+5713,BM25,0.35914753008966516,1,5,13,4,28778#0,Siapa pemimpin pertama dinasti Utsmaniyah ?
+5713,BGE 64,0.5646074506121888,1,5,13,4,12539#4,Siapa pemimpin pertama dinasti Utsmaniyah ?
+5713,BGE 512,0.6504262607311476,1,5,13,4,28778#0,Siapa pemimpin pertama dinasti Utsmaniyah ?
+5713,Hybrid,0.49820370960044086,1,5,13,4,28778#0,Siapa pemimpin pertama dinasti Utsmaniyah ?
+5714,BM25,1.0,0,4,10,1,1062970#2,Kapan Adobe Illustrator dirilis?
+5714,BGE 64,1.0,0,4,10,1,1062970#2,Kapan Adobe Illustrator dirilis?
+5714,BGE 512,1.0,0,4,10,1,1062970#2,Kapan Adobe Illustrator dirilis?
+5714,Hybrid,1.0,0,4,10,1,1062970#2,Kapan Adobe Illustrator dirilis?
+5719,BM25,0.5,1,5,10,1,458668#0,Apakah karya pertama dari Turbo ?
+5719,BGE 64,0.38685280723454163,1,5,10,1,44000#2,Apakah karya pertama dari Turbo ?
+5719,BGE 512,0.4306765580733929,1,5,10,1,44000#2,Apakah karya pertama dari Turbo ?
+5719,Hybrid,0.5,1,5,10,1,44000#2,Apakah karya pertama dari Turbo ?
+5842,BM25,0.9512312000626861,0,6,15,5,1068326#0,Tanggal berapa Super Idola Band didirikan?
+5842,BGE 64,0.9068250379649667,0,6,15,5,1068326#0,Tanggal berapa Super Idola Band didirikan?
+5842,BGE 512,0.8990671370233446,0,6,15,5,1068326#0,Tanggal berapa Super Idola Band didirikan?
+5842,Hybrid,0.9747429528567878,0,6,15,5,1068326#0,Tanggal berapa Super Idola Band didirikan?
