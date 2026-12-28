@@ -1,0 +1,66 @@
+name: Publish Arsip ranking signals
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '11,26,41,56 * * * *'
+concurrency: arsip-signals
+permissions:
+  contents: write
+  pages: write
+  actions: write
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/arsip
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: site
+          sparse-checkout: |
+            results
+            studies/arsip
+      - id: check
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install -q numpy==2.2.6
+          .venv/bin/python .github/arsip/signals.py
+      - name: Publish and verify the comparison
+        if: steps.check.outputs.ready == 'true'
+        id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd site
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add studies/arsip/index.html results/ranking_signals.csv
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish Arsip v9 results after validating all 960 predictions'
+            git push origin HEAD:gh-pages
+          fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent || echo 'Checking live files'
+          for attempt in {1..16}; do
+            ok=true
+            for file in studies/arsip/index.html results/ranking_signals.csv; do
+              curl -fsSL --max-time 20 "https://aldofahrezy.github.io/${file%index.html}?signals=$GITHUB_RUN_ID-$attempt" | cmp - "$file" || { ok=false; break; }
+            done
+            if $ok; then exit 0; fi
+            sleep 10
+          done
+          exit 1
+      - name: Stop after publication or a day without results
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DONE: ${{ steps.publish.outcome }}
+        run: |
+          age=$(( $(date +%s) - $(git log -1 --format=%ct) ))
+          if [ "$DONE" = success ] || [ "$age" -ge 86400 ]; then
+            gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/arsip-signals.yml/disable"
+            test "$DONE" = success
+          fi
