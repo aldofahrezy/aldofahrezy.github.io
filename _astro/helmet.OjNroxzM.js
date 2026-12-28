@@ -1,0 +1,1 @@
+var e=[`....#######....`,`..##LLWWWWW##..`,`.#DLLLLLLLSLL#.`,`.#DSSSLLLSSSSL#`,`#DDSSSSSSSSSSS#`,`#DDSSSD######G#`,`#DDS##IIIIIIIG#`,`#DD#LLWWWWWWWW#`,`.#D#SSLSLSLSLG#`,`.#D#DSLDSDLDLG#`,`..##DDSDSDSDG#.`,`....##DDSSLG#..`,`......######...`];export{e as t};
