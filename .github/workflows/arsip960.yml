@@ -1,0 +1,58 @@
+name: Publish Arsip full evaluation
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+concurrency: arsip-960
+permissions:
+  contents: write
+  pages: write
+  actions: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/arsip
+      - id: fetch
+        run: python3 .github/arsip/fetch.py
+      - uses: actions/checkout@v4
+        if: steps.fetch.outputs.ready == 'true'
+        with:
+          ref: gh-pages
+          path: site
+      - name: Validate all 960 paired rankings and publish
+        if: steps.fetch.outputs.ready == 'true'
+        run: |
+          if ! grep -q 'All 960 questions' site/studies/arsip/index.html; then
+            python3 -m venv .venv
+            .venv/bin/pip install -q pandas==2.3.3 numpy==2.2.6
+            .venv/bin/python .github/arsip/publish.py
+            cd site
+            git config user.name github-actions[bot]
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add studies/arsip/index.html results/arsip_audit.csv results/ranking_scores.csv
+            git commit -m 'Publish full Arsip GPU comparison across 960 MIRACL questions'
+            git push origin HEAD:gh-pages
+          fi
+      - name: Verify live page and downloads, then stop
+        if: steps.fetch.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent || echo 'Checking published files directly'
+          for attempt in {1..16}; do
+            ok=true
+            for file in studies/arsip/index.html results/arsip_audit.csv results/ranking_scores.csv; do
+              curl -fsSL --max-time 20 "https://aldofahrezy.github.io/${file%index.html}?arsip=$GITHUB_RUN_ID-$attempt" | cmp - "site/$file" || { ok=false; break; }
+            done
+            if $ok; then
+              gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/arsip960.yml/disable"
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1
