@@ -11,10 +11,10 @@ def read(body):
 
 data = fetch('arsip-indonesian-search-on-miracl')
 files = {f['fileName']: f for f in data.get('files', [])}
-if 'Traceback (most recent call last)' in data.get('log', ''):
+if 'adaptive_fusion.csv' not in files and 'Traceback (most recent call last)' in data.get('log', ''):
     raise RuntimeError('Inspect the Kaggle error log')
 if 'adaptive_fusion.csv' not in files:
-    print('Waiting for v8 predictions')
+    print('Waiting for question-only predictions')
     raise SystemExit
 
 rows = read(download(files['adaptive_fusion.csv']))

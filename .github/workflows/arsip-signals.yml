@@ -17,30 +17,31 @@ jobs:
         with:
           persist-credentials: false
           sparse-checkout: .github/arsip
+      - id: check
+        run: python3 .github/arsip/signals.py
       - uses: actions/checkout@v4
+        if: steps.check.outputs.ready == 'true'
         with:
           ref: gh-pages
           path: site
           sparse-checkout: |
             results
             studies/arsip
-      - id: check
-        run: |
-          python3 -m venv .venv
-          .venv/bin/pip install -q numpy==2.2.6
-          .venv/bin/python .github/arsip/signals.py
       - name: Publish and verify the comparison
         if: steps.check.outputs.ready == 'true'
         id: publish
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          python3 -m venv .venv
+          .venv/bin/pip install -q --only-binary=:all: numpy==2.4.2
+          .venv/bin/python .github/arsip/signals.py --publish
           cd site
           git config user.name github-actions[bot]
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add studies/arsip/index.html results/ranking_signals.csv
           if ! git diff --cached --quiet; then
-            git commit -m 'Publish Arsip v9 results after validating all 960 predictions'
+            git commit -m 'Publish Arsip ranking results after validating all 960 predictions'
             git push origin HEAD:gh-pages
           fi
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent || echo 'Checking live files'

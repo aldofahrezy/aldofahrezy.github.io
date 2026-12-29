@@ -1,5 +1,5 @@
 """Publish verified numeric Arsip outputs into the existing comparison panel."""
-import csv, html, io, math, os, re
+import csv, html, io, math, os, re, sys
 from pathlib import Path
 from fetch import fetch, download
 
@@ -62,14 +62,17 @@ def publish(body,site):
     print(means)
 
 if __name__=='__main__':
+    if '--publish' in sys.argv:
+        publish(Path('kaggle.csv').read_bytes(),Path('site'))
+        sys.exit()
     data=fetch('arsip-indonesian-search-on-miracl')
     if 'Traceback (most recent call last)' in data.get('log',''):
         raise RuntimeError('Inspect Kaggle log')
     for f in data.get('files',[]):
         if f['fileName']=='ranking_signals.csv':
-            publish(download(f),Path('site'))
+            Path('kaggle.csv').write_bytes(download(f))
             with open(os.environ['GITHUB_OUTPUT'],'a') as out:
                 print('ready=true',file=out)
             break
     else:
-        print('Waiting for Kaggle v9')
+        print('Waiting for Kaggle ranking signals')
